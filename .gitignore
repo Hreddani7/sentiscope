@@ -1,5 +1,5 @@
 # ---------- Python ----------
-__pycache__/
+*__pycache__/
 *.py[cod]
 *.pyo
 *.egg-info/
@@ -66,7 +66,7 @@ yarn-error.log*
 pnpm-debug.log*
 .vercel/
 
-.devcontainer/
+*.devcontainer/
 
 
 # ---------- Editors / OS ----------
