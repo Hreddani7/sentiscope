@@ -66,6 +66,9 @@ yarn-error.log*
 pnpm-debug.log*
 .vercel/
 
+.devcontainer
+
+
 # ---------- Editors / OS ----------
 .vscode/
 .idea/
